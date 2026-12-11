@@ -1,0 +1,12 @@
+node_modules
+dist
+data-src
+.DS_Store
+public/test-*.wav
+public/fonts/qcf2
+asr/model
+asr/model-ctc
+asr/model-tashkeel
+__pycache__
+.env
+.env.*

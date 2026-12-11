@@ -1,0 +1,8 @@
+node_modules
+dist
+data-src
+asr/model
+.DS_Store
+asr/model-ctc
+public/fonts/qcf2
+asr/model-tashkeel
